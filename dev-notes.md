@@ -5,8 +5,8 @@ Should figure out how javascript handles templates/inheritance -- these should b
 ### `Shot`
 - `x, y`
 - `speed`
-- `animate()` adjusts `x` by `speed`
-Currently moving draw into the class.
+- `animate()` adjusts `x` by `speed`  
+Currently moving draw into the class.  
 Also should move in sounds, probably...
 
 ### `Weapon` ?

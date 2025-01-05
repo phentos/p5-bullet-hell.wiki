@@ -1,3 +1,6 @@
+# The Game
+You are a squirt gun emoji. Kill them all?
+
 # Mechanics
 ## Despair?
 Currently:
